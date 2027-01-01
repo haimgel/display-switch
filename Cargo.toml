@@ -13,11 +13,14 @@ license = "MIT"
 [dependencies]
 config = { version = "0.15", features = ["ini"], default-features = false }
 paste = "1.0"
+# 7.0 moves `preference_dir()` on Windows to roaming AppData; only the macOS path calls it here.
 dirs = "6.0"
 serde = { version = "1.0", features = ["derive"] }
 anyhow = "1.0"
 log = "0.4"
 simplelog = "0.12"
+# ddc, ddc-i2c, ddc-macos, ddc-winapi and nvapi must stay on the versions ddc-hi uses: a newer major
+# only adds an unused second copy. Move them together with a ddc-hi release that does (0.4.1 needs ddc 0.2).
 ddc = "0.2"
 ddc-hi = "0.4"
 rusb = "0.9"
@@ -25,6 +28,7 @@ shell-words = "1.1"
 clap = { version = "4.6.10", features = ["derive"] }
 
 [build-dependencies]
+# 10.x needs Rust 1.96; take it together with a bump of rust-toolchain.toml.
 vergen-git2 = { version = "9.1.0", features = ["build", "cargo"] }
 
 [target.'cfg(target_os = "macos")'.dependencies]

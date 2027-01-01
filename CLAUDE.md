@@ -89,6 +89,15 @@ Configuration supports:
 - **clap** - CLI argument parsing
 - **simplelog** - Logging to platform-specific log files
 
+### Updating dependencies
+
+- Versions held back on purpose are explained next to the entry in `Cargo.toml`. In particular, `ddc` and its
+  backends follow `ddc-hi`, whatever Dependabot proposes.
+- Update the lockfile with
+  `CARGO_RESOLVER_INCOMPATIBLE_RUST_VERSIONS=fallback cargo update`. A plain `cargo update` picks crates that
+  need a newer Rust than `rust-toolchain.toml` pins.
+- A macOS build does not compile the Linux and Windows code. Rely on CI for those before releasing.
+
 ## Testing Strategy
 
 The project uses standard Rust unit tests with `cargo test`. Tests cover:
