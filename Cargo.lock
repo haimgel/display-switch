@@ -358,9 +358,9 @@ dependencies = [
 
 [[package]]
 name = "ddc-macos"
-version = "0.2.2"
+version = "0.2.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "28aca22e30b33daf41a5d269a19b00588adf5242ed5525d3818195de17a534dc"
+checksum = "53b740df872bbb41ffc2fec69d30a95dba9357064a0bc42925c57799e99904fb"
 dependencies = [
  "core-foundation",
  "core-foundation-sys",
