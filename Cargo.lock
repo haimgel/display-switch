@@ -460,6 +460,7 @@ dependencies = [
  "serde",
  "shell-words",
  "simplelog",
+ "udev",
  "uinput",
  "vergen-git2",
  "winapi",

@@ -36,6 +36,7 @@ ddc-macos = "0.2.3"
 
 [target.'cfg(target_os = "linux")'.dependencies]
 ddc-i2c = "0.2"
+udev = "0.2"
 uinput = "0.1"
 
 [target.'cfg(target_os = "windows")'.dependencies]
