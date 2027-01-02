@@ -30,6 +30,13 @@ On MacOS: the configuration file is expected in `~/Library/Preferences/display-s
 On Windows: the configuration file is expected in `%APPDATA%\display-switch\display-switch.ini`
 On Linux: the configuration file is expected in `$XDG_CONFIG_HOME/display-switch/display-switch.ini` or `~/.config/display-switch/display-switch.ini`
 
+To use a different file, pass it with `--config` (or `-c`), or set the `DISPLAY_SWITCH_CONFIG_FILE` environment
+variable. `--config` takes precedence if both are set. The file name must end in `.ini`:
+
+```bash
+display_switch --config /path/to/office.ini
+```
+
 Configuration file settings:
 
 ```ini
@@ -172,6 +179,9 @@ The diff output will show which USB IDs are most relevant.
 * On Windows: the log file is written to `%LOCALAPPDATA%\display-switch\display-switch.log`
 * On Linux: The log file is written to `$XDG_DATA_HOME/display-switch/display-switch.log`
  or `~/.local/share/display-switch/display-switch.log`
+
+The log file is overwritten each time the app starts. Run with `--debug` to also log detected USB devices and the output
+of external commands that succeed.
 
 ## Building from source
 

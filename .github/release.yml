@@ -5,6 +5,7 @@ changelog:
       - github-actions
     authors:
       - renovate[bot]
+      - dependabot[bot]
   categories:
     - title: Breaking Changes 🛠
       labels:
